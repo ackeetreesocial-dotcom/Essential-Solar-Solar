@@ -1,0 +1,13 @@
+{
+  "name": "Essential Solar Jamaica",
+  "description": "Premium solar energy solutions, residential & commercial installations, battery backup, and solar hardware ecommerce platform for Jamaica.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Ecommerce",
+    "Quote Generation",
+    "Inventory Management",
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

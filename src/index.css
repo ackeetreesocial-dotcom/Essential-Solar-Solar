@@ -1,0 +1,373 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Bodoni Moda", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Essential Solar Muted Editorial Palette (December 2026 Brand Guidelines) */
+  --color-brand-ivory: #F7F4ED;
+  --color-brand-limestone: #EAE4D9;
+  --color-brand-charcoal: #232522;
+  --color-brand-bronze: #785B32;
+  --color-brand-brass: #B7A486;
+  --color-brand-slate: #303A42;
+
+  /* Mapped Legacy / Semantic Tokens */
+  --color-brand-offwhite: #F7F4ED;
+  --color-brand-stone: #EAE4D9;
+  --color-brand-rule: #D6CCB9;
+  --color-brand-navy: #303A42;
+  --color-brand-amber: #785B32;
+  --color-brand-gold: #B7A486;
+  --color-brand-yellow: #B7A486;
+  --color-brand-accent: #303A42;
+  --color-brand-text: #232522;
+  --color-brand-muted: #54524C;
+  --color-brand-light: #F7F4ED;
+
+  --color-primary: #232522;
+  --color-primary-hover: #303A42;
+  --color-primary-accent: #785B32;
+  --color-secondary: #303A42;
+  --color-success: #2F5D46;
+  --color-warning: #785B32;
+  --color-danger: #A63A32;
+  --color-background: #F7F4ED;
+  --color-surface: #F7F4ED;
+  --color-cta: #232522;
+  --color-cta-dark: #181A17;
+  --color-cta-light: #EAE4D9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F4ED;
+    color: #232522;
+  }
+
+  body {
+    background-color: #F7F4ED;
+    color: #232522;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #232522;
+    outline-offset: 2px;
+  }
+}
+
+.rule-stone {
+  border-color: #D6CCB9;
+}
+
+.solar-gradient {
+  background: linear-gradient(135deg, #232522 0%, #303A42 100%);
+}
+
+.grid-bg {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(35, 37, 34, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 37, 34, 0.03) 1px, transparent 1px);
+}
+
+.btn-primary {
+  @apply bg-[#232522] hover:bg-[#303A42] active:bg-[#191B18] text-[#F7F4ED] font-medium h-[44px] px-6 rounded-md transition-colors duration-200 shadow-xs flex items-center justify-center gap-2 text-sm tracking-normal font-sans disabled:opacity-50 disabled:pointer-events-none cursor-pointer;
+}
+
+.btn-secondary {
+  @apply bg-[#EAE4D9] hover:bg-[#DFD7C8] active:bg-[#D5CBB9] text-[#232522] border border-[#B7A486]/60 font-medium h-[44px] px-6 rounded-md transition-colors duration-200 flex items-center justify-center gap-2 text-sm tracking-normal font-sans disabled:opacity-50 disabled:pointer-events-none cursor-pointer;
+}
+
+.btn-cta {
+  @apply bg-[#232522] hover:bg-[#303A42] active:bg-[#191B18] text-[#F7F4ED] font-semibold h-[44px] px-7 rounded-md transition-colors duration-200 shadow-xs flex items-center justify-center gap-2 text-sm tracking-normal font-sans disabled:opacity-50 disabled:pointer-events-none cursor-pointer;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-md;
+}
+
+.shadow-enterprise {
+  box-shadow: 0 2px 10px rgba(35, 37, 34, 0.06);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (min-width: 1024px) {
+  .clip-solution-slant {
+    clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%);
+  }
+  .clip-story-photo {
+    clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%);
+  }
+  .clip-step-slant {
+    clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+  }
+  .clip-cta-navy {
+    clip-path: polygon(7% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .clip-solar-box-panel {
+    clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .res-hero-photo {
+    clip-path: polygon(45% 0, 100% 0, 100% 100%, 33% 100%);
+  }
+  .res-pkg-slant {
+    clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+  }
+  .res-financing-photo {
+    clip-path: polygon(0 0, 35% 0, 30% 100%, 0 100%);
+  }
+  .res-financing-photo-pane {
+    clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%);
+  }
+  .es-hero-slant-right {
+    clip-path: polygon(46% 0, 100% 0, 100% 100%, 35% 100%);
+  }
+  .es-split-photo-left {
+    clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%);
+  }
+  .es-split-photo-right {
+    clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+/* ==========================================================================
+   Essential Solar Website Brand Guidelines (December 2026 — Muted Editorial)
+   Warm Ivory #F7F4ED / Limestone #EAE4D9 / Ink Charcoal #232522 /
+   Muted Bronze #785B32 / Soft Brass #B7A486 / Panel Slate #303A42
+   Typography: Inter (display, body, controls) + Bodoni Moda Semibold (figures & serif accents)
+   ========================================================================== */
+:root {
+  --es-ivory: #F7F4ED;
+  --es-limestone: #EAE4D9;
+  --es-charcoal: #232522;
+  --es-charcoal-hover: #303A42;
+  --es-bronze: #785B32;
+  --es-brass: #B7A486;
+  --es-slate: #303A42;
+  --es-slate-deep: #242C33;
+  --es-muted: #54524C;
+  --es-rule: #D6CCB9;
+  --es-icon-accent: #785B32;
+
+  /* Backward-compatible custom property aliases */
+  --es-forest: #232522;
+  --es-forest-soft: #303A42;
+  --es-orange: #785B32;
+  --es-orange-hover: #644A27;
+  --es-gold: #B7A486;
+  --es-white: #F7F4ED;
+  --es-pale-green: #EAE4D9;
+  --es-muted-green: #54524C;
+  --es-link-green: #785B32;
+
+  --font-inter: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-bodoni: "Bodoni Moda", Georgia, serif;
+}
+
+.surface-dark,
+.surface-forest {
+  --es-icon-accent: #B7A486;
+}
+
+.font-manrope {
+  font-family: var(--font-inter);
+}
+
+.font-bodoni {
+  font-family: var(--font-bodoni);
+  font-optical-sizing: auto;
+}
+
+.brand-editorial {
+  background-color: #F7F4ED;
+  color: #232522;
+  font-family: var(--font-inter);
+}
+
+.brand-editorial h1,
+.brand-editorial h2,
+.brand-editorial h3,
+.brand-editorial h4,
+.brand-editorial .font-display {
+  font-family: var(--font-inter);
+}
+
+.brand-editorial .font-bodoni {
+  font-family: var(--font-bodoni);
+}
+
+/* Focus Rings: Ink Charcoal on light surfaces, Soft Brass on dark surfaces */
+.brand-editorial a:focus-visible,
+.brand-editorial button:focus-visible,
+.brand-editorial input:focus-visible,
+.brand-editorial select:focus-visible,
+.brand-editorial textarea:focus-visible,
+.es-nav-focus a:focus-visible,
+.es-nav-focus button:focus-visible {
+  outline: 2px solid #232522;
+  outline-offset: 2px;
+}
+
+.brand-editorial .surface-dark a:focus-visible,
+.brand-editorial .surface-dark button:focus-visible,
+.brand-editorial .surface-dark input:focus-visible,
+.brand-editorial .surface-dark select:focus-visible,
+.brand-editorial .surface-dark textarea:focus-visible,
+.brand-editorial .surface-forest a:focus-visible,
+.brand-editorial .surface-forest button:focus-visible,
+.brand-editorial .surface-forest input:focus-visible,
+.brand-editorial .surface-forest select:focus-visible,
+.brand-editorial .surface-forest textarea:focus-visible {
+  outline: 2px solid #B7A486;
+  outline-offset: 2px;
+}
+
+.es-footer-focus a:focus-visible,
+.es-footer-focus button:focus-visible {
+  outline: 2px solid #785B32;
+  outline-offset: 2px;
+}
+
+/* Brand Guidelines Button & Link Primitives */
+.es-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #232522;
+  color: #F7F4ED;
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.35;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  transition: background-color 180ms ease, color 180ms ease;
+  cursor: pointer;
+}
+.es-btn-primary:hover {
+  background-color: #303A42;
+}
+.es-btn-primary:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.es-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #EAE4D9;
+  color: #232522;
+  border: 1px solid #B7A486;
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.35;
+  padding: 0.7rem 1.45rem;
+  border-radius: 0.375rem;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  cursor: pointer;
+}
+.es-btn-secondary:hover {
+  background-color: #232522;
+  color: #F7F4ED;
+  border-color: #232522;
+}
+
+.es-btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: #F7F4ED;
+  border: 1.5px solid rgba(247, 244, 237, 0.38);
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.35;
+  padding: 0.7rem 1.45rem;
+  border-radius: 0.375rem;
+  transition: background-color 180ms ease, border-color 180ms ease;
+  cursor: pointer;
+}
+.es-btn-outline-light:hover {
+  background-color: rgba(247, 244, 237, 0.1);
+  border-color: rgba(247, 244, 237, 0.7);
+}
+
+.es-link {
+  color: #6B502B;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  transition: color 160ms ease;
+}
+.es-link:hover {
+  color: #232522;
+}
+
+/* Scoped diagonal geometry for Commercial, Battery, Financing, and About layouts */
+@media (min-width: 1024px) {
+  .es-m4-hero-slant {
+    clip-path: polygon(45% 0, 100% 0, 100% 100%, 31% 100%);
+  }
+  .es-m4-panel-slant-2col {
+    clip-path: polygon(4.5% 0, 100% 0, 95.5% 100%, 0 100%);
+  }
+  .es-m4-panel-slant-3col {
+    clip-path: polygon(5.5% 0, 100% 0, 94.5% 100%, 0 100%);
+  }
+  .es-m4-featured-photo {
+    clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%);
+  }
+  .es-m4-smart-visual {
+    clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .es-m4-closing-photo {
+    clip-path: polygon(0 0, 38% 0, 31% 100%, 0 100%);
+  }
+  .es-m4-biz-divider {
+    transform: skewX(-16deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

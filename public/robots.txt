@@ -1,0 +1,18 @@
+# Essential Solar Jamaica Robots Exclusion Standard File
+# Dynamic Build Timestamp: Sun, 06 Dec 2026 16:59:24 GMT
+
+User-agent: *
+Allow: /
+
+# Block search engines from crawling administration or checkout directories
+Disallow: /admin
+Disallow: /admin/
+Disallow: /checkout
+Disallow: /checkout/
+Disallow: /cart
+Disallow: /cart/
+Disallow: /account
+Disallow: /account/
+
+# Point to dynamic sitemap xml location
+Sitemap: https://ais-dev-dfpwb7anbfqjuxmnxaoogi-393174188806.us-west2.run.app/sitemap.xml
